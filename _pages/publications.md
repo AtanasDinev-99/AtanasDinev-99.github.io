@@ -11,7 +11,6 @@ Major Revision at Management Science
 - Econometric Society Interdisciplinary Frontiers (ESIF) conference on Economics and AI+ML 2026 (ESIF AIML 2026)
 - 2025 Conference on Digital Experimentation @ MIT (CODE@MIT 2025)
 - INFORMS Revenue Management and Pricing Section Conference (RMP 2026)
-- 62nd Allerton Conference on Communication, Control, and Computing (Allerton 2026)
 
 
 
